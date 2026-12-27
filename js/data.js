@@ -26,6 +26,18 @@ const ALBUMS = [
     review: { status: "todo", firstImpression: "", picks: [], oneLine: "" }
   },
   {
+    id: "mbdtf",
+    title: "My Beautiful Dark Twisted Fantasy",
+    artist: "Kanye West",
+    year: 2010,
+    region: "해외",
+    genre: "힙합",
+    tracks: 13,
+    color: "#6b3fd1",
+    text: "#ffffff",
+    review: { status: "todo", firstImpression: "", picks: [], oneLine: "" }
+  },
+  {
     id: "lifes-like",
     title: "Lifes Like",
     artist: "재지팩트 (Jazzyfact)",
