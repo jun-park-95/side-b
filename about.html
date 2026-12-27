@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>소개 | Side B</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Side <span>B</span></a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#archive">아카이브</a>
+        <a href="about.html" aria-current="page">소개</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap" style="grid-template-columns:minmax(0,1fr)">
+        <div>
+          <h1>한 장씩, 끝까지 듣고 기록합니다</h1>
+          <p>Side B는 좋아하는 앨범을 처음부터 끝까지 듣고 첫인상, 추천 트랙, 한 줄 평으로 정리하는 개인 리뷰 아카이브입니다. 앨범이 늘어나도 장르, 지역, 발매 연도로 쉽게 찾을 수 있도록 구조를 먼저 설계했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <h2>사이트맵</h2>
+            <p>모든 앨범까지 두 번의 클릭 안에 도착하도록 메뉴를 세 개로 줄였습니다.</p>
+          </div>
+        </div>
+        <div class="sitemap">
+          <div class="root">Side B</div>
+          <ul>
+            <li><b>홈</b><span>사이트 소개 한 줄, 최근 앨범</span></li>
+            <li><b>아카이브</b><span>검색 · 장르 필터 · 지역 필터 · 발매 연도 정렬</span>
+              <ul style="margin-top:10px">
+                <li><b>리뷰 상세</b><span>앨범 정보, 첫인상, 추천 트랙, 한 줄 평, 이전·다음 앨범</span></li>
+              </ul>
+            </li>
+            <li><b>소개</b><span>사이트 목적, 사이트맵, 사용 기술</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <h2>이렇게 만들었어요</h2>
+            <p>콘텐츠가 늘어나도 관리하기 쉬운 구조를 목표로 했습니다.</p>
+          </div>
+        </div>
+        <div class="stack-list">
+          <div><b>데이터와 화면 분리</b><span>앨범 정보는 data.js 배열 하나에 모아 두고, 목록·상세·필터가 모두 이 배열을 읽습니다. 앨범 추가는 객체 하나만 넣으면 끝납니다.</span></div>
+          <div><b>반응형 레이아웃</b><span>CSS Grid와 미디어 쿼리로 PC는 4열, 태블릿은 자동 배치, 모바일은 2열로 바뀝니다.</span></div>
+          <div><b>검색과 필터</b><span>JavaScript로 장르·지역 필터와 검색을 함께 적용하고, 고른 조건을 브라우저에 기억합니다.</span></div>
+          <div><b>시맨틱 마크업과 접근성</b><span>header, nav, main, footer로 구조를 나누고, 눌린 버튼 상태와 카드 설명을 화면 낭독기에 알려줍니다.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Side B · 앨범 리뷰 아카이브</span>
+      <span>HTML · CSS · JavaScript · GitHub Pages</span>
+    </div>
+  </footer>
+</body>
+</html>
